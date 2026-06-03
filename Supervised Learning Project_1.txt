@@ -1,0 +1,249 @@
+# House Price Prediction Using Machine Learning
+
+## Project Overview
+
+This project is based on **House Price Prediction** using different Machine Learning Regression techniques.  
+The main goal of this project is to predict the price of a house using different house-related features like area, bedrooms, bathrooms, parking, age of property, and other important variables.
+
+In this project, different regression models were applied and compared to find the best performing model.
+
+---
+
+# Project Objective
+
+The main objective of this project is:
+
+- To understand house price data
+- To perform data analysis on the dataset
+- To build regression models
+- To evaluate model performance
+- To compare different machine learning models
+- To predict house prices accurately
+
+---
+
+# Dataset Information
+
+The dataset contains information related to houses and their prices.
+
+### Important Columns Used:
+
+- `house_id`
+- `area_sqft`
+- `bedrooms`
+- `bathrooms`
+- `floors`
+- `parking`
+- `house_age`
+- `location_score`
+- `house_price_inr` (Target Variable)
+
+### Target Variable
+
+**house_price_inr**
+
+This variable represents the final price of the house.
+
+---
+
+# Libraries Used
+
+The following Python libraries were used in this project:
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+
+These libraries helped in data analysis, visualization, model building, and performance evaluation.
+
+---
+
+# Part B : Exploratory Data Analysis (EDA)
+
+In this step, the dataset was explored and understood.
+
+### Tasks Performed:
+
+### 1. Dataset Loading
+The dataset was loaded using Pandas.
+
+### 2. Dataset Information
+Checked:
+
+- Number of rows and columns
+- Data types
+- Dataset structure
+
+### 3. Missing Value Check
+Checked whether the dataset contains null values or not.
+
+### 4. Statistical Summary
+Performed statistical analysis using:
+
+- Mean
+- Minimum Value
+- Maximum Value
+- Standard Deviation
+- Quartiles
+
+### 5. Correlation Analysis
+A heatmap was created to understand relationships between variables.
+
+### 6. Data Visualization
+Scatter plot was used to check the relationship between:
+
+**Area vs House Price**
+
+---
+
+# Part C : Simple Linear Regression
+
+Simple Linear Regression was applied using:
+
+### Independent Variable:
+`area_sqft`
+
+### Dependent Variable:
+`house_price_inr`
+
+### Tasks Performed:
+
+- Train Test Split
+- Model Training
+- Prediction
+- Regression Line Visualization
+- Slope and Intercept Calculation
+
+The model was trained to understand how house area affects house price.
+
+---
+
+# Part D : Model Evaluation Metrics
+
+Different evaluation metrics were used to check model performance.
+
+### Metrics Used:
+
+### 1. MAE (Mean Absolute Error)
+Used to calculate average prediction error.
+
+### 2. MSE (Mean Squared Error)
+Used to measure squared error.
+
+### 3. RMSE (Root Mean Squared Error)
+Used to calculate prediction error in original unit.
+
+### 4. R² Score
+Used to measure model accuracy.
+
+---
+
+# Part E : Multiple Linear Regression
+
+Multiple Linear Regression was performed using multiple independent variables.
+
+### Features Used:
+
+- area_sqft
+- bedrooms
+- bathrooms
+- floors
+- parking
+- house_age
+- location_score
+
+### Tasks Performed:
+
+- Feature Selection
+- Train Test Split
+- Model Training
+- Prediction
+- Model Accuracy Check
+
+This model performed better because multiple features were used.
+
+---
+
+# Part F : Polynomial Regression
+
+Polynomial Regression was applied to capture non-linear relationships in data.
+
+### Tasks Performed:
+
+- Polynomial Feature Transformation
+- Model Training
+- Prediction
+- R² Score Evaluation
+
+This model helped understand whether the relationship between area and price is non-linear.
+
+---
+
+# Part G : Gradient Descent
+
+Gradient Descent optimization was implemented manually.
+
+### Tasks Performed:
+
+- Initialized slope and intercept
+- Applied learning rate
+- Updated values using iterations
+- Calculated optimized slope and intercept
+
+This helped understand how machine learning models optimize themselves during training.
+
+---
+
+# Part H : Bias Variance & Model Diagnostics
+
+Model diagnostics were performed to understand model quality.
+
+### Tasks Performed:
+
+### 1. Residual Analysis
+Residuals were calculated to understand prediction errors.
+
+### 2. Residual Plot
+Scatter plot was created to check error distribution.
+
+### 3. Residual Distribution
+Histogram was used to check whether residuals are normally distributed.
+
+### 4. Overfitting and Underfitting Check
+Train score and test score were compared.
+
+This step helped determine whether the model is:
+
+- Good Fit
+- Overfitting
+- Underfitting
+
+---
+
+# Model Comparison
+
+Different regression models were compared using R² Score.
+
+### Models Compared:
+
+1. Simple Linear Regression
+2. Multiple Linear Regression
+3. Polynomial Regression
+
+The model with the highest accuracy was considered the best model.
+
+---
+
+# Conclusion
+
+In this project, house price prediction was performed using different machine learning regression techniques.
+
+First, data analysis and visualization were completed to understand the dataset. After that, Simple Linear Regression, Multiple Linear Regression, and Polynomial Regression models were built and evaluated using MAE, MSE, RMSE, and R² Score.
+
+Gradient Descent was also implemented to understand optimization in machine learning. Finally, model diagnostics were performed to check model quality and compare performance.
+
+Overall, this project helped in understanding how machine learning regression models are used for real-world house price prediction.
+
+---
